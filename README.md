@@ -63,5 +63,5 @@ The interface is designed for simplicity:
 - Explore a cloud-based implementation for remote access.
 - Investigate machine learning-based adaptive scrambling.
 
-Conclusion
+# Conclusion
 This project successfully demonstrates B8ZS and HDB3 scrambling techniques, providing a user-friendly GUI for input and visualization. It not only strengthens the conceptual understanding of digital transmission but also offers a hands-on approach to implementing and visualizing these crucial techniques in data communication.
